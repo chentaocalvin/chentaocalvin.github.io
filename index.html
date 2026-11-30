@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Music, research, and selected work by Chentao Wang, School of Music, Capital Normal University.">
+  <title>Chentao Wang · Music and research</title>
+  <link rel="canonical" href="https://chentaocalvin.github.io/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#research">Skip to research</a>
+  <main>
+    <header class="intro">
+      <div>
+        <h1>Chentao Wang</h1>
+        <p class="affiliation">School of Music, Capital Normal University</p>
+        <p class="bio">I sing, play piano, and study how audio models listen to music.</p>
+        <nav aria-label="On this page">
+          <a href="#research">Research</a>
+          <a href="#works">Projects</a>
+          <a href="#performance">Performance</a>
+        </nav>
+      </div>
+      <img class="profile" src="assets/profile.webp" width="323" height="248" alt="A hand marking a score at a piano">
+    </header>
+
+    <section id="research" aria-labelledby="research-heading">
+      <h2 id="research-heading">Selected research</h2>
+      <article class="research-project" id="stem-removal" aria-labelledby="research-project-title">
+        <div class="summary">
+          <h3 id="research-project-title">Question-Dependent Responses to Musical Stem Removal in Four Audio–Language Models</h3>
+          <div class="resource-links">
+            <a class="project-link" href="papers/stem-removal-research.pdf">Read manuscript (PDF)</a>
+            <a class="project-link" href="assets/research.webp">View study results</a>
+          </div>
+        </div>
+        <div class="art">
+          <img src="assets/stem-removal-cover.png" width="1610" height="840" alt="Two open pairs of brackets frame the same passage of an abstract score.">
+        </div>
+      </article>
+      <article class="publication" id="published-paper" aria-labelledby="publication-title">
+        <span class="publication-target" id="publication" aria-hidden="true"></span>
+        <figure class="publication-chart">
+          <img src="assets/publication-timing.png" width="1288" height="688"
+               alt="Concept diagram. A reactive note arrives after the beat. Reducing processing time brings the note closer. Starting that same shorter process in advance lets the note sound on the beat.">
+        </figure>
+        <div class="publication-record">
+          <p class="recording-info">Published paper · <cite>ITM Web of Conferences</cite> 88, 01026 (2026)</p>
+          <h3 id="publication-title">Frontier of Artificial Intelligence Music Generation and Digital Audio Signal Processing: From Deep Architecture Reconstruction to Multimodal Interactive Systems</h3>
+          <p>Chentao Wang</p>
+          <div class="resource-links">
+            <a class="project-link" href="papers/music-generation-and-dsp.pdf">Read published paper (PDF)</a>
+            <a class="project-link" href="https://doi.org/10.1051/itmconf/20268801026">Publisher (DOI)</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="works" aria-labelledby="works-heading">
+      <h2 id="works-heading">Selected work</h2>
+      <article class="work" id="bel-canto" aria-labelledby="bel-canto-title">
+        <a class="art" href="https://chentaocalvin.github.io/bel-canto-voice/" aria-label="Open the BEL CANTO tool">
+          <img src="assets/bel-canto-thumb.webp"
+               srcset="assets/bel-canto-thumb.webp 800w, assets/bel-canto.webp 1774w"
+               sizes="(max-width: 43rem) calc(100vw - 2.5rem), (max-width: 60.5rem) calc(36vw - 1.62rem), 20.16rem"
+               width="1774" height="887" alt="A man singing from a score as a woman listens at the edge of an opera stage">
+        </a>
+        <div class="summary">
+          <h3 id="bel-canto-title">BEL CANTO</h3>
+          <p>I built BEL CANTO for people who want to sing the arias they love, even without formal vocal training. They can shape the sound of their own singing to express what the music means to them.</p>
+          <a class="project-link" href="https://chentaocalvin.github.io/bel-canto-voice/">Open BEL CANTO</a>
+          
+        </div>
+        <details class="notes">
+          <summary>Inside the tool</summary>
+          <p>The idea grew out of conversations with listeners at concerts. Listeners described the sound they imagined for a favorite aria and how hard it was to sing it that way.</p>
+          <p>Sing into the microphone or load a recording. Save two settings in A/B and switch between them on the same phrase. Try holding pitch steady while you change the formants, then listen again with accompaniment.</p>
+        </details>
+      </article>
+      <article class="work" id="almost-familiar" aria-labelledby="almost-familiar-title">
+        <a class="art" href="assets/almost-familiar.webp" aria-label="View the artwork for Almost Familiar at full size">
+          <img src="assets/almost-familiar-thumb.webp"
+               srcset="assets/almost-familiar-thumb.webp 800w, assets/almost-familiar.webp 1774w"
+               sizes="(max-width: 43rem) calc(100vw - 2.5rem), (max-width: 60.5rem) calc(36vw - 1.62rem), 20.16rem"
+               width="1774" height="887" loading="lazy" alt="Layers of red and yellow pigment trail away into a dark field">
+        </a>
+        <div class="summary">
+          <h3 id="almost-familiar-title">Almost Familiar</h3>
+          <p class="recording-info">Composition for Max · <time datetime="PT3M2S">3:02</time></p>
+          <p>Two melodies slip out of step with each other as they return.</p>
+          <audio controls preload="metadata" aria-label="Listen to Almost Familiar">
+            <source src="media/almost-familiar.m4a" type="audio/mp4">
+            <a href="media/almost-familiar.m4a">Listen to Almost Familiar</a>
+          </audio>
+        </div>
+        <details class="notes">
+          <summary>Composition notes</summary>
+          <p>In Proust, a few notes from a sonata bring back part of Swann’s past. My Max patch records about forty seconds of two melodies as they play, then brings them back in reverse at different speeds. By the end, the voice that opened the piece is playing alone again.</p>
+          <p>Keep <code>polypoly.maxpat</code> in the same folder as the main patch, <code>《Almost Familiar》.maxpat</code>. Open the main patch in Max 9.1.4, turn on audio, then start the piece. Some notes are chosen at random, so each performance can differ from the recording above.</p>
+        </details>
+      </article>
+      <article class="work" id="star" aria-labelledby="star-title">
+        <a class="art" href="assets/star.webp" aria-label="View the artwork for Star at full size">
+          <img src="assets/star-thumb.webp"
+               srcset="assets/star-thumb.webp 800w, assets/star.webp 1774w"
+               sizes="(max-width: 43rem) calc(100vw - 2.5rem), (max-width: 60.5rem) calc(36vw - 1.62rem), 20.16rem"
+               width="1774" height="887" loading="lazy" alt="An ink-wash interpretation of a star">
+        </a>
+        <div class="summary">
+          <h3 id="star-title">Star <span lang="zh-Hans">《恒星》</span></h3>
+          <p class="recording-info">Electronic composition in Ableton Live · <time datetime="PT7M44S">7:44</time></p>
+          <p>The music follows a star from its formation through an explosion and into the next cycle.</p>
+          <audio controls preload="metadata" aria-label="Listen to Star">
+            <source src="media/star.m4a" type="audio/mp4">
+            <a href="media/star.m4a">Listen to Star</a>
+          </audio>
+
+        </div>
+        <details class="notes">
+          <summary>Composition notes</summary>
+          <p>I call the synthesizer motif <i>Gravity</i> and the piano-like melody <i>Inner Force</i>. Repeating the last beat of a four-beat fragment creates the five-beat glitch cycle.</p>
+          <p>After the explosion, Gravity returns an octave lower among particle sounds and children’s voices. That return grew out of my reading of Laozi’s <i>Daodejing</i>.</p>
+          <p>The recording above is my final mix. The Live 12.2.5 project includes the recorded and imported audio. Playback in Live also uses sounds from the Core Library and <i>The Forge by Hecq</i>, along with plug-ins from Xfer (Serum and Serum 2), FabFilter, Waves and GRM Tools.</p>
+        </details>
+      </article>
+    </section>
+
+    <section id="performance" aria-labelledby="performance-heading">
+      <h2 id="performance-heading">Performance</h2>
+      <div class="performance-group">
+        <h3>Voice</h3>
+        <div>
+          <p class="recording"><span lang="it">Aprite un po’ quegli occhi</span> <small>W. A. Mozart · <i lang="it">Le nozze di Figaro</i> · <time datetime="PT3M48S">3:48</time></small></p>
+          <p class="recording"><span lang="it">O Carlo, ascolta</span> <small>Giuseppe Verdi · <i lang="it">Don Carlo</i> · <time datetime="PT2M50S">2:50</time></small></p>
+          <details class="recording">
+            <summary><span lang="zh-Hans">春</span> <small><time datetime="PT1M38S">1:38</time></small></summary>
+            <audio src="media/performances/chun.flac" controls preload="none" aria-label="春"></audio>
+            <a class="project-link" href="media/performances/chun.m4a" download>Download recording</a>
+          </details>
+          <p class="recording"><span lang="zh-Hans">岳飞</span> <small><time datetime="PT2M31S">2:31</time></small></p>
+          <details class="recording">
+            <summary><span lang="it">Parlami d’amore, Mariù</span> <small>Cesare Andrea Bixio · <time datetime="PT2M9S">2:09</time></small></summary>
+            <audio src="media/performances/parlami-damore-mariu.flac" controls preload="none" aria-label="Parlami d’amore, Mariù"></audio>
+            <a class="project-link" href="media/performances/parlami-damore-mariu.m4a" download>Download recording</a>
+          </details>
+        </div>
+      </div>
+      <div class="performance-group">
+        <h3>Piano</h3>
+        <div>
+          <p class="recording"><span lang="en">Étude in C-sharp Minor, Op. 10, No. 4 (“Torrent”)</span> <small>Frédéric Chopin · <time datetime="PT2M13S">2:13</time></small></p>
+          <p class="recording"><span lang="fr">Pagodes</span> <small>Claude Debussy · <i lang="fr">Estampes</i> · <time datetime="PT5M23S">5:23</time></small></p>
+          <p class="recording"><span lang="en">Prelude and Fugue in A-flat Major, BWV 862</span> <small>J. S. Bach · <time datetime="PT4M45S">4:45</time></small></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+    const disclosures = document.querySelectorAll("#bel-canto-demo, #performance details.recording");
+    const slots = document.querySelectorAll(".hosted-player");
+    const audioPlayers = document.querySelectorAll("audio, video");
+
+    function removeOtherFrames(activeSlot) {
+      for (const slot of slots) {
+        if (slot !== activeSlot) slot.replaceChildren();
+      }
+    }
+
+    for (const disclosure of disclosures) {
+      const audio = disclosure.querySelector("audio, video");
+      const slot = disclosure.querySelector(".hosted-player");
+      disclosure.addEventListener("toggle", () => {
+        if (audio) {
+          if (!disclosure.open) audio.pause();
+          else if (audio.preload === "none") {
+            audio.preload = "metadata";
+            audio.load();
+          }
+        }
+        if (!slot) return;
+        if (!disclosure.open) {
+          slot.replaceChildren();
+          return;
+        }
+        for (const other of disclosures) {
+          if (other !== disclosure && other.querySelector(".hosted-player")) other.open = false;
+        }
+        removeOtherFrames(slot);
+        for (const player of audioPlayers) player.pause();
+        const frame = document.createElement("iframe");
+        frame.src = slot.dataset.embed;
+        frame.title = slot.dataset.title;
+        frame.referrerPolicy = "strict-origin-when-cross-origin";
+        frame.allow = "encrypted-media; picture-in-picture; fullscreen";
+        frame.allowFullscreen = true;
+        slot.replaceChildren(frame);
+      });
+    }
+
+    document.addEventListener("play", (event) => {
+      if (!(event.target instanceof HTMLMediaElement)) return;
+      for (const disclosure of disclosures) {
+        if (disclosure.querySelector(".hosted-player")) disclosure.open = false;
+      }
+      removeOtherFrames(null);
+      for (const player of audioPlayers) {
+        if (player !== event.target) player.pause();
+      }
+    }, true);
+  </script>
+</body>
+</html>
